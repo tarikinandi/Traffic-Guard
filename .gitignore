@@ -1,0 +1,23 @@
+# IDE Files
+.idea/
+.vscode/
+*.swp
+*.iml
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Environment Variables (CRITICAL)
+.env
+
+# Build Results
+target/
+build/
+node_modules/
+dist/
+*.jar
+
+# Logs
+logs/
+*.log
